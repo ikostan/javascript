@@ -1,0 +1,30 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-store/
+
+# Build artifacts
+dist/
+build/
+out/
+coverage/
+
+# IDE files (WebStorm/IntelliJ)
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/ # If using VS Code alongside WebStorm
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Other common files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
